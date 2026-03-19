@@ -1,6 +1,8 @@
 #!/bin/bash
 #script que reciba como parámetros el nombre de archivo, columna de incio, columna fin y que calcular la distancia y saque el promedio de distancias.
 
+# Vamo a cambiarlo 
+
 echo "Inserte el archivo y las columnas forward y reverse, en este orden: Archivo forward Reverse"
 
 arch=$1
